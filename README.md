@@ -37,6 +37,3 @@ Because n8n workflows are essentially structured JSON, you can clone this entire
    * Set up an OAuth2 Web Client in Google Cloud Console for the Gmail node.
 5. Toggle the workflow to **Active**. The Cron trigger is currently set to fire daily at 7:00 AM.
 
-## 📸 Interface Preview
-*(Insert a screenshot of the dark-mode email briefing here)*
-*(Insert a screenshot of your n8n canvas here)*
